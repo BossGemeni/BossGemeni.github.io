@@ -1,8 +1,8 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.bossgemeni.twa",
-        "sha256_cert_fingerprints": ["86:53:8D:D5:FB:33:0F:0F:AE:AA:AF:68:57:3D:50:55:29:8C:39:DE:11:0A:3D:34:1E:8C:D2:BA:65:05:66:F9"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.bossgemeni.twa",
+    "sha256_cert_fingerprints": ["64:F0:B5:AD:D3:4D:C7:D1:A2:49:57:54:A7:FF:7D:15:A7:29:E9:AE:FE:A3:83:F7:63:61:54:AA:16:1D:A9:17"]
+  }
+}]
